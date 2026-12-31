@@ -5,5 +5,13 @@
 ۱. بازی کردن نسخه‌ی منتشرشده در نشانی https://aalldsks.github.io/pasargad-vi/ برای همه آزاد و رایگان است.
 ۲. هرگونه کپی، بازنشر، فروش، تغییر، مهندسی معکوس، استفاده از کد، مدل‌ها، تصاویر یا طراحی‌های این بازی در پروژه‌ی دیگر، کلی یا جزئی، بدون اجازه‌ی کتبی سازنده ممنوع است.
 ۳. دیدن کد در گیت‌هاب به معنای اجازه‌ی استفاده از آن نیست.
-۴. کتابخانه‌ها و فونت‌هایی که در بازی به کار رفته‌اند تحت پروانه‌ی خودشان هستند: three.js (MIT)، فونت‌های لاله‌زار و وزیرمتن (SIL OFL 1.1). این بند حقوق آن‌ها را تغییر نمی‌دهد.
+۴. کتابخانه‌ها و فونت‌هایی که در بازی به کار رفته‌اند تحت پروانه‌ی خودشان هستند: three.js (MIT)، رمزگشای meshoptimizer (MIT)، Workbox در sw.js (MIT)، فونت‌های لاله‌زار و وزیرمتن (SIL OFL 1.1). این بند حقوق آن‌ها را تغییر نمی‌دهد.
 ۵. برای گرفتن اجازه، از طریق صفحه‌ی گیت‌هاب سازنده تماس بگیرید.
+
+---
+English summary: Copyright © 2026 the creator of PASARGAD VI (GitHub: AalLdsks). All rights reserved.
+This repository is public so the game can be played and the code viewed. It is NOT open source:
+no permission is granted to copy, modify, redistribute, sell or reuse any part of the code, models,
+images or designs without written permission. Playing the published game at
+https://aalldsks.github.io/pasargad-vi/ is free. Third-party libraries and fonts keep their own
+licences (three.js MIT, meshoptimizer decoder MIT, Workbox MIT, Lalezar and Vazirmatn SIL OFL 1.1).

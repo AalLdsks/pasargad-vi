@@ -9,7 +9,7 @@ Re-scan: `python3 build/scout_diff.py` lists source files changed since `build/s
 Everything below is **inspiration + Persian content we own** (the user's own older projects). Web material is craft knowledge only, no text copied. All names fictional; keep to content rules (no real people, no ethnic insults, non-sexual).
 
 ### S-A. Mission structure that already fits Pasargad (from the user's own Design Book)
-Source: `/workspace/projects/e64c693c-be73-4147-8696-dcc16d752bd5/files/PASARGAD_Design_Book_Part1.md` (§1.1–1.5) and `PASARGAD_Review_Master.md` (§3–§6).
+Source: `<private>/files/PASARGAD_Design_Book_Part1.md` (§1.1–1.5) and `PASARGAD_Review_Master.md` (§3–§6).
 1. **Five beats per mission** — 🪝 hook (giver speaks in own voice: what/where/until when/risk/reward in Toman, shown *before* accepting) → 🧰 prep (2–4 choices: tool, partner or route, each with a *visible* effect later) → 🎬 timed scene (2–4 real mechanic steps, ≥1 timed, no answer given in its own text) → 🌀 twist (picked at random from a table of 3–6 per mission so replays differ) → 📰 consequence (receipt, character reaction, newspaper/radio headline, effect on a district or market).
 2. **Mission card** for writers: code · giver · economy tier · genre · duration · prerequisite (bond ≥ n) · steps (mechanic codes) · twist table · fail penalty · reward source.
 3. **Three failure grades**: 🟡 limping (less pay, continue) · 🟠 escaped (no pay, no fine, if you took the escape route) · 🔴 caught (fine/stars/court). Fine never > 25 % of the mission pay. *Failure has a scene too.*
@@ -30,14 +30,14 @@ Yalda kursi night with real Hafez omen + stealing the neighbour's watermelon · 
 - **Story opening already in FORGE**: عمو ناصر, the shattered «لوح زرین پاسارگاد» held by six "wolves" — the story team should keep that spine.
 
 ### S-D. Storylet banks (huge, Persian, already written)
-- `75060afc…/work/src/gtalife_r122/data/route_events.json` — 32 driving events with 2–3 choices and weighted outcomes (red light, …) → **road-trip storylets** on `PV.travel` and long highway drives.
+- `[private]/work/src/gtalife_r122/data/route_events.json` — 32 driving events with 2–3 choices and weighted outcomes (red light, …) → **road-trip storylets** on `PV.travel` and long highway drives.
 - `…/data/moments.json` (188 KB) — place-bound micro-choices (café, bookshop café, cat café, rooftop, student café, fortune café…) with mood/rep effects → **interior storylets** for PV.inside.
 - `…/data/calendar.json` — Iranian calendar: Nowruz, Sizdah-be-dar, Saadi/Ferdowsi/Attar days, Haft-sin, overheard lines, konkur → **daily calendar flavour** (greeting, shop decor, radio line).
 - `…/data/jobs.json` — 404 jobs, each with place, tools, two sensory lines, 5 rank titles and scenarios → side-jobs and ped professions.
 - `…/data/crimes.json` — small street crimes with tension "frames", win and fail texts.
 - `…/data/foods.json` — 43 Persian dishes with price/satiety/buff + sensory description → restaurant menus.
-- `/workspace/work/b23/IDEAS.md` — 200 "living world" ideas incl. 8 lives with distinct lifestyles (rich/athlete/artist/mechanic/social/explorer).
-- `/workspace/work/b23/LIFE23_NOTES.md` — **city memory**: a citizen you helped (lost kid, delivery, taxi…) reappears later, greets you and gives a gift; friends who miss you after 4 days; birthdays.
+- `<private>/b23/IDEAS.md` — 200 "living world" ideas incl. 8 lives with distinct lifestyles (rich/athlete/artist/mechanic/social/explorer).
+- `<private>/b23/LIFE23_NOTES.md` — **city memory**: a citizen you helped (lost kid, delivery, taxi…) reappears later, greets you and gives a gift; friends who miss you after 4 days; birthdays.
 ⚠ `data/chat.json`/`personas.json` contain adult-intent keyword lists — do NOT port those; only the greeting/compliment lines are usable.
 
 ### S-E. Craft from the open web (inspiration only, no text copied)
@@ -83,9 +83,9 @@ Yalda kursi night with real Hafez omen + stealing the neighbour's watermelon · 
 | 27 | bot data/mafias.json | 12 crime families, boss lines, trials (e.g. 10 s oath of silence: press nothing) | faction flavour; the "do nothing for 10 s" trial is a gem | story / A19 | P2 | queued (re-home nationalities) |
 | 28 | bot data/haunts.json | 8 urban-legend entities + lines, night-only | night secrets | A13 / story | P2 | queued |
 | 29 | bot data/people.json | big Persian first/last names (m/f, incl. Kurdish/Azeri), nicknames, traits | ped names for PV.crowd `.name` | A104 | P1 | queued |
-| 30 | e64c693c Design Book §1 | 5-beat mission engine, 26 mechanics, 3 fail grades, clue notebook, end screen | mission framework for 3D | story | P0 | queued |
-| 31 | e64c693c Review_Master §6 | 15 set-piece mission pitches | content | story | P1 | queued |
-| 32 | 75060afc/pasargad_ref/IDEAS_*.md | bot-era idea batches (micro panels, combat panels, per-system) | mostly Telegram-UI specific; skim only | — | P3 | new |
+| 30 | [private] Design Book §1 | 5-beat mission engine, 26 mechanics, 3 fail grades, clue notebook, end screen | mission framework for 3D | story | P0 | queued |
+| 31 | [private] Review_Master §6 | 15 set-piece mission pitches | content | story | P1 | queued |
+| 32 | [private]/pasargad_ref/IDEAS_*.md | bot-era idea batches (micro panels, combat panels, per-system) | mostly Telegram-UI specific; skim only | — | P3 | new |
 | 33 | b23/IDEAS.md | 200 living-world ideas | mostly already mirrored in checklist (A2/A3/A5) | — | P3 | ck (many) |
 | 34 | b44/alive44 horn reactions | peds react with a line when player honks | done in scout_streettalk | scout | P0 | patch |
 | 35 | web: drawcall-ai/lod (MIT) | three.js LOD lib: simplified meshes, baked low-poly, impostors, instancing, dithered fades by screen size | reference for world27/landmarks27 far LODs | world27, landmarks27 | P1 | new (ref) |
@@ -103,7 +103,7 @@ Yalda kursi night with real Hafez omen + stealing the neighbour's watermelon · 
 | 47 | b44/c44 f_events (sale) + scout_streettalk | daily per-shop sale & barker line | reason to enter shops | A13 | P2 | queued (with #4) |
 | 48 | b24/l24src/d_wanted.js busted flow | busted card: pay fine / bribe officer (chance %) / jail N hours | FORGE bust consequence check needed (رشوه ×2 in FORGE) | A21 | P2 | queued |
 | 49 | b24/l24src/d_wanted.js respray | enter workshop calmly → respray (cost) → cops lose you; fails if seen entering | classic GTA loop; FORGE has «رنگ‌کاری» ×2 (verify) | A21 / garage | P1 | queued |
-| 50 | 92bc5309/work/b22s p2_data.js, p5_missions.js | B22 systems data (missions, empire, phone) | mostly superseded by FORGE Empire; skim for phone app ideas | A23 | P3 | new |
+| 50 | [private]/work/b22s p2_data.js, p5_missions.js | B22 systems data (missions, empire, phone) | mostly superseded by FORGE Empire; skim for phone app ideas | A23 | P3 | new |
 
 ---------------------------------------------------------------------------------------------------
 ## PATCH CANDIDATES (built by scout)

@@ -1,4 +1,7 @@
-# HANDOFF — PASARGAD VI FORGE (project 0a54cb24)
+# HANDOFF — PASARGAD VI FORGE
+
+> یادداشت: مسیرهای `files/`، `build/`، `work/`، `shots/` و `backups/` در این سند به فضای کار خصوصی ساخت اشاره دارند و در این مخزن نیستند. Paths like `build/…` refer to the private build workspace, not this repo.
+
 Latest healthy build: files/PASARGAD_VI_FORGE_v28.html (2026-12-31) = v27 + fix28 + people27 + story27. Base for v29 = v28 (rebuild: build/merge.py v27 OUT build/patches/fix28.py people27.py story27.py; v27 = v26 + polish27 landmarks27 world27 scout_streettalk).
 Rules: build/PREAMBLE.md. Tracker: build/checklist.csv. Log: build/PROGRESS.md, build/BOARD.md. Old docs: build/docs_archive/.
 Test: python3 build/runtest.py <abs html> <png> [ms] --drive --eval=JS ; python3 build/gate_views.py <html> <prefix> <evalJS|-> x,z,yaw ...

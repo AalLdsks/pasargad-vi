@@ -1,4 +1,7 @@
-# PROGRESS (FORGE project 0a54cb24)
+# PROGRESS
+
+> یادداشت: مسیرهای `files/`، `build/`، `work/`، `shots/` و `backups/` در این سند به فضای کار خصوصی ساخت اشاره دارند و در این مخزن نیستند. Paths like `build/…` refer to the private build workspace, not this repo.
+
 - 2026-12-30 18:02 base v26; wave 1 running: world27, garage27, landmarks27, polish27, people27, scout, story27.
 - 2026-12-30 18:36 DAILY LIMIT hit. Nothing merged yet; latest healthy = files/PASARGAD_VI_FORGE_v26.html. Lesson: 7 parallel teams overloaded the 2-core box (load 12–15, tests took minutes) → next time max 2 teams running browser tests at once; others do Blender/asset work.
   Partial state (all on disk):
@@ -31,5 +34,10 @@
   * Checklist: done 73→79 (945, 76, 208 + 3 new rows 1413–1415).
   NEXT: garage27 redesign (distinct silhouettes, fix side=False bug), story27 ch2+ cutscene polish/radio hook, HLOD fix, police/EMS fleet, rigged Blender characters.
 
+- 2026-12-31 21:05 Tehran (daily report fire) — no work since v28 report → no report sent. Quota free (daily 22%), so continued: garage27 side=False crash FIXED in build/assets/cars_g27.py (glass rows now ignore bool 'side'; trim band uses sideTrim/side is not False; backup cars_g27.py.bak_fire1). Spec+template stage now passes for all 13 cars up to the Blender-only step (mathutils). Blender NOT on PATH in this sandbox anymore → run work/setup_env.sh before the next build. Still needed: real per-car silhouettes (same cabin issue), then build/pack/runtest/critic.
+
+- 2027-01-01 03:20 Tehran — user: "continue, masterpiece". Repo clone already in sync with origin/main (914dd93). WAVE 3 (v29) dispatched: w3-repo (GitHub audit: README/LICENSE all-rights-reserved/description/Pages/PWA sw cache/docs CHANGELOG + docs/screenshots before/after), w3-street (street29.py shops w/ shutters+vitrines+signs, bakery, supermarket, cafe, pharmacy, mechanic w/ car on lift, gas, carwash + life), w3-civic (civic29.py apartments balconies/coolers/night windows, construction+crane, school, mosque, hospital+ambulance, movers), w3-garage (garage29.py real per-car silhouettes; Blender-only phase A, then 1 short test). Then: story «پرونده‌ی نارنج» full test, mobile fps test, new people. Every big change: before/after shots → repo docs/screenshots/vNN + README «قبل/بعد», mention in main-chat report.
+
 ## REPORTS
 - 2026-12-31 14:03 v27 → main chat report sent (73/1412 done, 24 in progress), GitHub a3a3502 pushed (index.html with PWA, README v27 + All rights reserved, docs/). Repo description NOT changed (no API endpoint available) — README carries the version name.
+- 2026-12-31 ~15:10 v28 → main chat report sent (79/1415 done, 23 in progress), GitHub 914dd93 pushed (index.html with PWA, README v28, docs/ + STORY_BIBLE).
