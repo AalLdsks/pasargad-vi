@@ -11,7 +11,7 @@
   * runtest.py: --drive broken (use PV.near=car;PV.board()); fresh save PV.play() starts frozen intro → use «گردش آزاد» entry. Fix runtest first.
   RESUME ORDER: fix runtest → polish27 → landmarks27 → world27 → garage27/people27/scout → merge v27 one by one → deliver + push GitHub + report to main chat → story27.
 
-- 2026-12-31 14:30 Tehran — v27 BUILT: files/PASARGAD_VI_FORGE_v27.html (6.51 MB) = v26 → polish27 → landmarks27 → world27 → scout_streettalk (build/merge.py). runtest --drive: 0 errors, boot 34 s, all add-on err fields null; gate views Pardis/Alborz tunnel 0 errors (shots/world27g/m_*, b_*).
+- 2026-12-31 14:00 Tehran — v27 BUILT: files/PASARGAD_VI_FORGE_v27.html (6.51 MB) = v26 → polish27 → landmarks27 → world27 → scout_streettalk (build/merge.py). runtest --drive: 0 errors, boot 34 s, all add-on err fields null; gate views Pardis/Alborz tunnel 0 errors (shots/world27g/m_*, b_*).
   * runtest fixed: clicks «گردش آزاد» (.roam6), boards via PV.near=car;PV.board() (+PV.sit fallback, SwiftShader ~0.2 fps), --eval=JS option. build/gate_views.py = teleport views + shots.
   * polish27: Toman + wallet chip OK; HLOD ground/LOD merge turned screen GREY while driving → disabled (S.hlodOn=false), batcher+skipEmpty+prewarm kept; added E3/E4 eye catch-light emissive .49/.55→.16 (white face halos).
   * world27: late-install race fixed (waits for w.tex; ds.L threw). Tehran ±2376 m, 128 tiles, ring freeway, tunnel, Pardis towers.
@@ -21,4 +21,15 @@
   * Repo: remote a00ff0e was the user's own re-minified v26 + PWA (manifest, icons, sw.js) — v27 keeps PWA via build/pwa_inject.py. repo/docs archived to build/docs_archive/ (+ remote_index_a00ff0e.html).
   NEXT: people27 retest → garage27 redesign → story27 (STORY_BIBLE) → landmarks LOD budget → HLOD fix.
 
+- 2026-12-31 ~15:00 Tehran — v28 BUILT: files/PASARGAD_VI_FORGE_v28.html (6.68 MB) = v27 → fix28 → people27 → story27 (build/merge.py; backup backups/FORGE_v27_before_v28.html). runtest --drive: 0 errors, boot 46 s, add-on errs null; people shots + story test 0 errors on v28.
+  * fix28 (NEW): the white "face halos" + blue/white dots were NOT eye emissive — bloom downsample let HDR specular fireflies (up to 14x) through. Clamp every tap to 3.5 → halos gone, lamps still bloom. shots/people27v28/sheet_v27_vs_v28.jpg. Critic 9.
+  * people27: retested on v27; sangak was a single-sided sheet (black) and flapped in idle clips → removed from kits (Blender now makes it a closed slab, kept for later); canes no longer swing horizontal (no shiver clip with cane). Tris +5–13k, calls ±0. Critic 8.
+  * story27 (NEW): build/STORY_BIBLE.md + build/patches/story27.js «پرونده‌ی نارنج», 5 chapters, phone «مأموریت» page section, localStorage pv_story27, window.PVSTORY27. Tested: phone page, ch1 dialogue→ride goal, ch3 start→go goal (work/story27/st.py). Full playthrough not possible in SwiftShader. Critic 8.
+  * landmarks27 Milad: measured (work/landmarks27/tprobe.py) — hiding landmarks changes tris by ~0 (590–630k at the close view) → old "+675k" was streaming noise; within budget, no change.
+  * polish27 HLOD stays disabled (S.hlodOn=false) — not fixed.
+  * garage27 NOT merged: template still gives same cabin to all cars; build of civic/kei/shahin/volk/toro fails (TypeError 'bool' not subscriptable: side=False collides with band dict use). Needs real per-car body redesign next wave.
+  * Checklist: done 73→79 (945, 76, 208 + 3 new rows 1413–1415).
+  NEXT: garage27 redesign (distinct silhouettes, fix side=False bug), story27 ch2+ cutscene polish/radio hook, HLOD fix, police/EMS fleet, rigged Blender characters.
+
 ## REPORTS
+- 2026-12-31 14:03 v27 → main chat report sent (73/1412 done, 24 in progress), GitHub a3a3502 pushed (index.html with PWA, README v27 + All rights reserved, docs/). Repo description NOT changed (no API endpoint available) — README carries the version name.
