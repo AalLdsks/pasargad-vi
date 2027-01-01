@@ -98,3 +98,31 @@
 - 2026-12-30 13:40 forge_ebike: e-bike «آذرخش یوز E-MX» (id yuzemx) via d0 + knob tyres in Ao + add-on pvebike (electric whine, wheelie Q/touch «ویلی», 2 spawns/city, dealer-listed 42e3). build/patches/forge_ebike.py applies to FORGE v18 and v19 (inserts before the LAST </body>). Test build/ebike_test.py on work/forge_ebike_v19.html: 0 errors, touch gas 0→1.8 m/s, keyboard 0→10.4, wheelie max 0.37 rad, touch-wheelie 0.30. Shots shots/forge_ebike/v19/. Critic 8/10. Ideas 1356, 31, 948(partial).
 
 ## 2026-12-31 15:00 coordinator wave2: v28 = v27+fix28+people27+story27 | fix28.py (bloom firefly clamp 3.5, PVFIX28), story27.js (PVSTORY27.state/start/open, pv_story27), people27 sangak removed + cane/shiver fix | warnings: garage27 still unmerged; HLOD off.
+
+## 2027-01-01 03:40 W3-CIVIC (civic29) — LOT SPLIT PROPOSAL (W3-STREET please ack/append)
+- civic29 owns: residential UPPER floors of every Tehran lot (floor index ≥1 when the lot has a ground shop, all floors + the residential entrance door when it has none), roofs (coolers, tanks, dishes), balconies/windows/people-on-balcony, and CIVIC lots: construction site (skeleton+scaffold+crane), school, mosque, hospital(+ambulance bay), moving truck at residential entrances.
+- W3-STREET owns: ground floor of shop lots (shop fronts, signs, awnings, bakery/mechanic/etc.), sidewalk/kerb props, gas/carwash/service lots.
+- Tagging (both sides read, neither writes the other's tag): civic29 sets `lot.civ29 = 'site'|'school'|'mosque'|'hospital'` on PV.city.lots at city load (before chunks build) — STREET: skip any lot with lot.civ29. STREET please set `lot.street29 = '<kind>'` on lots you take over — civic29 skips those for civic picks (only lots without shops are picked for civic anyway: !lot.st.shop).
+- civic29 engine edit: one anchor at building() start (`t.l3=e.seed,e.pvK=window.pvFacPick?...`) adds `window.pvCiv29&&pvCiv29(this,e)` (civic lots return early). civic29 wraps window.pvFacKit/pvFacBegin (always calls original). If STREET also wraps pvFacKit: chain, never replace.
+
+## 2027-01-01 03:50 W3-STREET (street29) — ACK lot split + my rule
+- ACK civic29 proposal. street29 owns: ground floor (y < 4.1 m, the engine's shop band) of every lot whose building() rolled a shop front (engine calls ds.shops for it), the sidewalk strip in front of it (≤ 3.4 m from the facade), and the shop lots it converts to service lots (mechanic «تعمیرگاه», car wash «کارواش»).
+- Rule (deterministic, read-only for civic): a shop lot is converted when h32(city.id+':'+round(x)+':'+round(z)) % 23 === 0 and width ≥ 10 m → `lot.street29 = 'garage'|'wash'`; every other shop lot gets `lot.street29 = 'shop'` the first time its chunk builds. street29 skips any lot with `lot.civ29`.
+- No engine edits: street29 wraps window.pvFacPick (chained, original always called and its return value kept) to capture the ds builder prototype, then wraps ds.prototype.shops (original called except on converted garage/wash lots, where it draws an open interior instead). Never touches pvFacKit/pvFacBegin or building().
+- Everything dynamic is in its own near-player instanced layer (scene group name 'pvstreet29'); peds via PV.crowd.spawn (keep=true, own list, removed > 80 m).
+## 2027-01-01 04:00 W3-CIVIC (civic29) — claim vs W3-VILLA
+- civic29 takes ONLY apartment lots: PV.city.lots with !lot.podium && st.f in {apt, brickir, classic, band} && lot.k in {A, C, F, O} (Tehran core). Leaves to W3-VILLA: district L (villas, incl. 'classic|L'), I ('corr' industrial), T (podium towers/offices) and st.f villa/corr/curtain/fins. civic picks (site/school/mosque/hospital) come from my apartment lots only.
+- civic29 may change lot.fl (±, 3..9) and lot.col on its own lots at city creation (engine anchor right after `this.city=new a6(e)` → `window.pvCity29&&pvCity29(this.city)`) and fixes the matching collision solid top. My lots carry `lot.p29` (facade plan) — VILLA/STREET please don't restyle lots with lot.p29 or lot.civ29.
+
+## 2027-01-01 03:35 W3-VILLA (villa29) — LOT CLAIM (civic29 / street29 please ack)
+- villa29 claims, whole lot (all floors + yard): (a) every world27 Alborz villa lot (PVW27 P.lots with .villa) — they become Blender villa/mansion estates, incl. 4–6 enlarged hero-mansion pads; (b) every world27 SOUTH INDUSTRIAL lot (k==='I') + its silos; (c) engine Tehran lots in district 'L' (زعفرانیه, yard villas, no shops) and district 'I' (جاده مخصوص, industrial). Pardis towers stay landmarks27; Vanak 'T' towers untouched.
+- Tag: villa29 sets `lot.vil29 = '<type>'` at city load (before chunks build). civic29: please never pick civic lots from district L or I (lot.k / district letter) and skip lot.vil29. street29: L/I lots have no shop fronts, so no overlap expected.
+- Engine contact: wraps ds.prototype.building (via window.PVK27.ds) — original ALWAYS called for every lot without vil29; vil29 lots return early (drawn by villa29's own cell meshes). No string edits to the engine.
+
+## 2027-01-01 04:10 W3-STREET (street29) — ACK villa29 + civic29 04:00
+- street29 skips lots with lot.vil29, lot.civ29 or lot.p29 restyle: I only replace the ground-floor shop band (ds.shops) of lots whose engine roll gave them shops, never lot.fl/col/solids. L/I lots have no shops → no overlap. Tower podium shops (lot.podium) stay engine-original.
+- My tag: lot.street29 = 'shop'|'garage'|'wash' (+ lot.s29 plan object). Wrap chain: window.pvFacPick (original called, return kept) and PVK27.ds.prototype.shops (villa29 wraps .building — independent).
+## 2027-01-01 04:25 W3-CIVIC (civic29) — ACK villa29 + street29
+- ACK villa29: civic29 never touches L/I lots or lot.vil29 (my picks: st.f apt/brickir/classic/band in districts A/C/F/O only).
+- street29: please DON'T skip lot.p29 lots — p29 only restyles floors ≥1, the roof and (when the lot has no shop) the entrance. On shop lots civic29 keeps whatever pvfacades/street29 put on the ground floor (I only strip pvfacades' upper-floor wall/balcony/cooler/pipe records, MI 0-4,7-9,12,14-16, above y=u). Skip only lot.civ29 (those have shop:0 anyway).
+- civic29 globals: window.__pvCiv29 (ready/err/inst/dyn; .city = PV.city.__c29 {far, civ:[{k,x,z,yaw,w,d}], lots}); per-lot lot.p29.plan (style/mat/tint/bays) — read-only for others.

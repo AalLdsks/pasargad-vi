@@ -37,3 +37,30 @@ GTA-style satire, but warm. Jokes come from character (the mechanic who names ev
 - Shirin's radio show plays player's choices back on «پاسارگاد ۹۶» radio.
 - Reza unlocks a tow-truck side job loop.
 - Mahin's café as a save point with a real interior.
+
+---
+
+# §2 STORY — «شیفت شب» (story29, PASARGAD VI FORGE v29)
+
+Grounded, realistic, everyday Tehran. All people, apps and businesses FICTIONAL. No villains, no guns: the pressure is rent, night work and looking after neighbours.
+
+## Logline
+Rent just went up. The player starts night shifts on the fictional ride app «همراه‌راه» and, one trip at a time, becomes the person the whole apartment building calls at 1 a.m.
+
+## Cast
+| Name | Role | Quirk |
+|---|---|---|
+| نگار سلیمی | nursing student, later on night duty at the hospital | always late, always holding notes |
+| آقای توکلی | retired geography teacher, 3rd floor, lives alone | sets his pills by the wall clock; son abroad |
+| اوستا جمال | cheap street mechanic | honest at heart, buys parts from the wrong supplier |
+| آقا صمد | landlord | not a bad man, counts everything in inflation |
+
+## Chapters (s29_1..s29_4, localStorage `pv_story29`, window.PVSTORY29)
+1. **مسافر اول** — landlord raises rent; first app trip: get Negar to her exam before the doors close (timed).
+2. **نسخه‌ی شبانه** — on foot to the 24h pharmacy, deliver Mr Tavakoli's blood-pressure pills; tea and loneliness.
+3. **لنت تقلبی** — a friend's taxi lost its brakes (fake pads). Tow it to Jamal's. CHOICE: refund + genuine parts, or report to the trade guild.
+4. **اورژانس** — 00:40, Mr Tavakoli's chest pain, ambulance stuck in traffic: drive him to the ER, wait on foot. Mild stroke caught in time; his son covers a month's rent; the landlord freezes the increase. Ending «همسایه».
+
+## Hooks
+- Shares the phone «مأموریت» page under «پرونده‌ی نارنج» (section #pvs29).
+- Later: the hospital lot from civic29 as the real ER destination; ride-app side job loop; Negar as recurring contact.

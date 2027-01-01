@@ -1,5 +1,5 @@
 // PASARGAD VI — service worker. Bump V on every release so phones pick up the new build.
-const V = 'v28';
+const V = 'v29';
 importScripts('https://storage.googleapis.com/workbox-cdn/releases/7.3.0/workbox-sw.js');
 const { registerRoute } = workbox.routing;
 const { NetworkFirst, CacheFirst } = workbox.strategies;

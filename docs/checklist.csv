@@ -26,7 +26,7 @@ id,agent,phase,status,idea,note
 25,A1,P1 ماشین و رانندگی,planned,آسیب تدریجی بدنه: فرورفتگی، خط، شکستن شیشه,
 26,A1,P1 ماشین و رانندگی,planned,جدا شدن سپر و درب در تصادف شدید,
 27,A1,P1 ماشین و رانندگی,planned,آتش گرفتن موتور بعد از آسیب زیاد,
-28,A1,P1 ماشین و رانندگی,planned,کثیف شدن و گل‌آلود شدن ماشین و کارواش,
+28,A1,P1 ماشین و رانندگی,in_progress,کثیف شدن و گل‌آلود شدن ماشین و کارواش,v29 carwash wash works; dirt not yet
 29,A1,P1 ماشین و رانندگی,planned,دوربین داخل کابین با دست راننده روی فرمان,
 30,A1,P1 ماشین و رانندگی,planned,چرخش فرمان واقعی با حرکت دست‌ها,
 31,A1,P1 ماشین و رانندگی,done,موتورسیکلت با تکیه دادن در پیچ و تک‌چرخ,
@@ -80,7 +80,7 @@ id,agent,phase,status,idea,note
 79,A2,P4 کاراکتر، چهره و انیمیشن,planned,فیزیک لباس و مو با باد,
 80,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,برنامه روزانه NPC: خانه، کار، خرید، خواب,
 81,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,بازار سنتی با فروشنده‌هایی که داد می‌زنند,
-82,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,نانوایی سنگکی با صف و بوی نان (افکت),
+82,A3,P3 زنده بودن دنیا، NPC و پلیس,in_progress,نانوایی سنگکی با صف و بوی نان (افکت),v29 street29 bakery queue (no smell fx yet)
 83,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,بستنی‌فروشی، آب‌میوه‌فروشی و دکه روزنامه,
 84,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,دستفروش مترو,
 85,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,گدا، نوازنده خیابانی و آدم‌های جالب,
@@ -140,12 +140,12 @@ id,agent,phase,status,idea,note
 139,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,چشمه‌های آب گرم سرعین,
 140,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,آبشارها و رودخانه‌های جاری,
 141,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,سدها و دریاچه‌ها,
-142,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,معادن و کارخانه‌ها,
+142,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,in_progress,معادن و کارخانه‌ها,v29 villa29 factories/warehouses/silos (no mines)
 143,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,فرودگاه‌های چند شهر با پرواز سریع,
 144,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,ایستگاه‌های قطار با مترو تهران,
 145,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,تابلوهای راهنمای دوزبانه فارسی/انگلیسی,
 146,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,علائم رانندگی کامل و چراغ راهنمایی,
-147,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,پمپ بنزین، تعمیرگاه، کارواش در مسیرها,
+147,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,in_progress,پمپ بنزین، تعمیرگاه، کارواش در مسیرها,v29 street29 mechanic+carwash service lots (gas station still v5)
 148,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,رستوران‌های بین راهی,
 149,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,نقشه بزرگ با زوم و مسیریابی GPS صوتی فارسی,
 150,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,مینی‌مپ چرخشی,
@@ -168,7 +168,7 @@ id,agent,phase,status,idea,note
 167,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,باد که درخت‌ها و پرچم‌ها را تکان دهد,
 168,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,فصل‌ها: بهار شکوفه، پاییز برگ ریزان,
 169,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,نور چراغ‌های شهر در شب,p2_city partial
-170,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,نئون مغازه‌ها,
+170,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,نئون مغازه‌ها,v29 street29 neon signs at night
 171,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,سایه‌های نرم آبشاری با LOD,
 172,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,بازتاب صفحه‌ای ارزان برای خیس بودن جاده,
 173,A5,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,آب با موج، کف ساحل و شفافیت,
@@ -286,10 +286,10 @@ id,agent,phase,status,idea,note
 285,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,داخل خانه‌های سنتی با حوض و حیاط,
 286,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,آپارتمان مدرن با آسانسور,
 287,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,مغازه‌ها قابل ورود,
-288,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,مسجد با داخل کامل و نور,
+288,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,مسجد با داخل کامل و نور,v29 civic29 mosque dome/minarets (no interior)
 289,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,حمام سنتی و موزه,
-290,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,مدرسه و دانشگاه,
-291,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,بیمارستان قابل ورود,
+290,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,مدرسه و دانشگاه,"v29 civic29 school lot (yard, flag, kids)"
+291,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,بیمارستان قابل ورود,v29 civic29 hospital + ambulance (not enterable)
 292,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,ایستگاه پلیس,
 293,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,پاساژ چند طبقه,
 294,A12,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,خانه بازیکن قابل تزیین,
@@ -385,7 +385,7 @@ id,agent,phase,status,idea,note
 384,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,دود دهان در هوای سرد,
 385,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,سایه ابرها روی زمین,
 386,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,پرده‌ها که با باد تکان می‌خورند,
-387,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,لامپ‌های چشمک‌زن مغازه‌ها,
+387,A15,P9 فنی، کیفیت، آنلاین و پولیش,done,لامپ‌های چشمک‌زن مغازه‌ها,v29 street29 LED chaser / neon flicker signs
 388,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,آب‌پاش پارک‌ها,
 389,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,فواره‌های میدان‌ها,
 390,A15,P9 فنی، کیفیت، آنلاین و پولیش,planned,پرچم‌ها روی برج‌ها,
@@ -529,11 +529,11 @@ id,agent,phase,status,idea,note
 528,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,جاده‌های بین شهری با منظره‌ی تغییرکننده (کوه → کویر → جنگل),
 529,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,محله‌های فقیر و پولدار با تفاوت واقعی در ماشین‌ها، لباس‌ها و نور,
 530,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,فضای سبز بیشتر: درخت‌های چنار، جوی‌های آب ولیعصر، باغچه‌ها,
-531,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,بالکن‌ها با گلدان، لباس پهن‌شده، کولر آبی روی پشت‌بام,
-532,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,کولر آبی، دیش ماهواره، آنتن و منبع آب روی پشت‌بام‌ها (حس ایران واقعی),
+531,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,بالکن‌ها با گلدان، لباس پهن‌شده، کولر آبی روی پشت‌بام,"v29 civic29: balconies w/ pots+laundry, coolers"
+532,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,کولر آبی، دیش ماهواره، آنتن و منبع آب روی پشت‌بام‌ها (حس ایران واقعی),"v29 civic29 roofs: coolers, dishes, tanks, antennas, solar"
 533,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,دیوارنگاره‌ها (مورال) روی ساختمان‌های بلند,
 534,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,کوچه‌های بن‌بست، پله‌ها و میان‌برهای مخفی,
-535,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,تابلوهای مغازه‌ها متنوع و بدون تکرار,
+535,A17,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,تابلوهای مغازه‌ها متنوع و بدون تکرار,"v29 street29: per-bay unique Persian signs (canvas atlas, 5 styles)"
 536,A18,P5 ماموریت، داستان، باس‌ها و شغل‌ها,planned,پرده‌ی اول «بازگشت»: فرودگاه امام، تاکسی تا خانه‌ی پدری، کوچه‌ی کودکی که همه تو را می‌شناسند,A90 چاشنی: تو تاکسی، راننده‌ی پیر از آینه نگاهت می‌کنه و می‌گه «شما پسر فلانی نیستی؟»؛ وسط راه یه ماشین بی‌پلاک دنبالتون می‌افته و اولین تعقیب بازی قبل از رسیدن به خونه شروع می‌شه.
 537,A18,P5 ماموریت، داستان، باس‌ها و شغل‌ها,planned,ماموریت «آلبوم پدر»: هر عکس یک ماموریت فلش‌بک در ایران دهه‌ی ۵۰ با پیکان نو,A90 چاشنی: هر عکس آلبوم یه تیکه‌اش پاره‌ست؛ آخر فلش‌بک می‌فهمی تیکه‌ی پاره‌شده چهره‌ی عمو ناصره و آلبوم خودش یه نقشه‌ست.
 538,A18,P5 ماموریت، داستان، باس‌ها و شغل‌ها,planned,فلش‌بک‌های قابل بازی با پدر جوان، رنگ تصویر قدیمی,A90 چاشنی: لحظه‌ی برگشت از فلش‌بک رنگ آروم‌آروم برمی‌گرده و همون پیکان قدیمی رو امروز توی همون کوچه، خاک‌گرفته، پیدا می‌کنی.
@@ -657,7 +657,7 @@ id,agent,phase,status,idea,note
 656,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,ماشین‌های پارک‌شده‌ای که صبح می‌روند و شب برمی‌گردند,
 657,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,چراغ پنجره‌ها شب‌ها یکی‌یکی خاموش شود,
 658,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,صدای تلویزیون و دعوای خانوادگی از پنجره‌ها,
-659,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,بچه‌ها بعد از مدرسه با کوله‌پشتی در کوچه,
+659,A20,P3 زنده بودن دنیا، NPC و پلیس,in_progress,بچه‌ها بعد از مدرسه با کوله‌پشتی در کوچه,v29 school kids at the bell
 660,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,سرویس مدرسه صبح‌ها,
 661,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,رفتگرها شب‌ها و ماشین آشغال,
 662,A20,P3 زنده بودن دنیا، NPC و پلیس,planned,وانت‌های میوه‌فروش با بلندگو («هندونه شیرین...»),
@@ -981,7 +981,7 @@ id,agent,phase,status,idea,note
 980,A36,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,کاشان: خانه‌های تاریخی با شاه‌نشین و گودال باغچه,
 981,A36,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,داخل خانه‌ها هم مخصوص هر شهر (فرش، رنگ، وسایل),
 982,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,پنت‌هاوس بالای برج با استخر روی بام و منظره‌ی شهر,
-983,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,عمارت لواسان با باغ، فواره و گاراژ ۲۰ ماشینه,
+983,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,عمارت لواسان با باغ، فواره و گاراژ ۲۰ ماشینه,v29 villa29 5 hero mansion pads (no 20-car garage/interior)
 984,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,ویلای شمال با جنگل و دریا,
 985,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,هتل‌های لوکس با لابی مرمر، لوستر، آسانسور شیشه‌ای,
 986,A37,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,رستوران گردان بالای برج میلاد,
@@ -1040,7 +1040,7 @@ id,agent,phase,status,idea,note
 1039,A40,P8 ویژه‌ها، امپراتوری، رازها و آخر بازی,planned,حالت «زندگی واقعی»: گرسنگی، خواب، خستگی و قبض‌ها (اختیاری),
 1040,A40,P8 ویژه‌ها، امپراتوری، رازها و آخر بازی,planned,ادیتور ماموریت که بازیکن‌ها ماموریت بسازند و به اشتراک بگذارند,
 1041,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,برج‌های نمادین خیالی در هر کشور با بام قابل دسترسی,
-1042,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,آسمان‌خراش در حال ساخت با جرثقیل و ماموریت پارکور,
+1042,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,آسمان‌خراش در حال ساخت با جرثقیل و ماموریت پارکور,v29 civic29 construction site + slewing crane (no parkour mission)
 1043,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,پل معلق عظیم بین دو بخش شهر,
 1044,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,پایگاه زیرزمینی مخفی بازیکن با آسانسور زیر گاراژ,
 1045,A41,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,هتل زیر آب در دبی,
@@ -1085,7 +1085,7 @@ id,agent,phase,status,idea,note
 1084,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,«پالت رنگ» هر شهر با مشاور هنری: تهران خاکستری-گرم با چراغ زرد، اصفهان فیروزه‌ای-طلایی، یزد کاهگلی-نارنجی,p2_city partial p2b
 1085,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,نور ساعت طلایی و ساعت آبی (بعد از غروب) با دقت؛ شهرها در این دو ساعت بهترین شکل را دارند,
 1086,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,مه نرم در دوردست (Atmospheric Perspective) تا عمق داشته باشد,
-1087,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,هیچ دیوار صاف و تکراری: آلودگی، لکه‌ی باران، ترک، کولر، سیم برق روی نما,
+1087,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,هیچ دیوار صاف و تکراری: آلودگی، لکه‌ی باران، ترک، کولر، سیم برق روی نما,v29 civic29 varied facades; no stains/cracks yet
 1088,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,planned,سیم‌های برق و تلفن بین تیرها (حس شهر واقعی ایران),
 1089,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,پیاده‌روهای با کاشی متفاوت، جدول رنگ‌شده‌ی زرد و سیاه، جوی آب,p2_city partial p2b
 1090,A44,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,done,درخت‌های چنار، کاج، نخل و سرو با سایه‌ی تکان‌خورده,v4 p2_city
@@ -1377,7 +1377,7 @@ id,agent,phase,status,idea,note
 1376,A219,P2,planned,Luxury house: pink blossom three-storey house,refs build/refs/user_1230_houses 2026-12-30
 1377,A219,P2,planned,Luxury house: octagonal central-courtyard house with Persian howz,refs build/refs/user_1230_houses 2026-12-30
 1378,A219,P2,planned,Luxury house: round wooden forest cabin,refs build/refs/user_1230_houses 2026-12-30
-1379,A219,P2,planned,Small street shops with Persian signs + fictional brands,refs build/refs/user_1230_houses 2026-12-30
+1379,A219,P2,done,Small street shops with Persian signs + fictional brands,refs build/refs/user_1230_houses 2026-12-30 | v29 street29 shops + fictional Persian brands
 1380,A219,P2,planned,Three-wheel café truck with interior,refs build/refs/user_1230_houses 2026-12-30
 1381,A219,P2,planned,"Detailed alley kit (vending machine, coolers, signs)",refs build/refs/user_1230_houses 2026-12-30
 1382,A219,P2,planned,Two-storey café with round terrace,refs build/refs/user_1230_houses 2026-12-30
@@ -1400,7 +1400,7 @@ id,agent,phase,status,idea,note
 1399,A219,P2,done,"House variety + micro-detail: coolers, metal balconies, gutters, pots, laundry lines, dishes, awnings, tiles, varied stairs/doors",refs build/refs/user_1230c 2026-12-30; done FORGE_v22 build/patches/forge_facades.py (critic 8/10)
 1400,A219,P2,done,"Mediterranean white-blue multi-storey tower, orange clay roof, balconies (north/port cities)",refs build/refs/user_1230c 2026-12-30; done FORGE_v22 build/patches/forge_facades.py (critic 8/10)
 1401,A219,P2,planned,"Ultra-modern yellow diamond villa with big glass + matching original yellow supercar (luxury/desert, buyable)",refs build/refs/user_1230c 2026-12-30
-1402,A108,P3,planned,"Alive city: ambient sound, lit windows at night, people on balconies",refs build/refs/user_1230c 2026-12-30
+1402,A108,P3,done,"Alive city: ambient sound, lit windows at night, people on balconies",refs build/refs/user_1230c 2026-12-30 | v29 civic29 night windows + residents on balconies
 1403,A103,P7,done,"Huge seamless open world (much bigger map, streaming)",v27 world27
 1404,A10,P9,planned,"Player-driven online mode: free static-host friendly (WebRTC peer rooms / optional relay), shared world, player economy",user 2026-12-30 13:38
 1405,A16,P1 ماشین و رانندگی,done,"Blender car pilot: Peugeot 405 class (پارس‌ران ۴۰۵) — template body, wide lamps+slatted grille, alloy rims, light glass + low-poly interior",FORGE_v21 2026-12-30 critic 8
@@ -1414,3 +1414,9 @@ id,agent,phase,status,idea,note
 1413,STORY,v28,done,داستان «پرونده‌ی نارنج»: ۵ فصل در تهران با خاله مهین، رضا پیچ، شیرین داوری و فرّخ‌نیا؛ صفحه‌ی داستان در گوشی,story27 v28
 1414,POLISH,v28,done,رفع هاله‌ی سفید روی صورت‌ها و نقطه‌های نورانی روی زمین (bloom fireflies clamp),fix28 v28
 1415,PEOPLE,v28,done,وسایل رهگذرها: کیف دستی، کیسه‌ی خرید، کلاه ایمنی، هدفون، کیف کمری + واکنش و غر زدن به بوق,people27 v28
+1416,W3-STREET,wave3 v29,done,"street29: Iranian shop fronts w/ roll-up shutters, vitrines, awnings, mechanic w/ car on lift, car wash, shopkeepers/queues/van unloading",2027-01-01
+1417,W3-CIVIC,wave3 v29,done,"civic29: parametric Tehran apartment facades + civic lots (construction crane, school, mosque, hospital+ambulance, movers)",2027-01-01
+1418,W3-VILLA,wave3 v29,done,"villa29: Blender villas (5 types) + 5 hero mansions + 8 industrial/office estates (Alborz, Zafaranieh, south industrial)",2027-01-01
+1419,W3-GARAGE,wave3 v29,done,garage29: 13 cars rebuilt in Blender with own silhouettes (no shared cabin) — shading still below p405 bar,2027-01-01
+1420,W3-STORY2,wave3 v29,done,"story29 «شیفت شب»: grounded 4-chapter story (ride-app night driver, fictional people), tested end to end",2027-01-01
+1421,W3-STORY2,wave3 v29,done,"story27 «پرونده‌ی نارنج» full automated playthrough 5/5 chapters + ending, 0 errors",2027-01-01
