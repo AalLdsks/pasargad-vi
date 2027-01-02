@@ -8,7 +8,7 @@ id,agent,phase,status,idea,note
 7,A1,P1 ماشین و رانندگی,done,دنده‌عقب با بوق هشدار برای اتوبوس و کامیون,v5 p1e: reverse beeper for bus/truck (L>7)
 8,A1,P1 ماشین و رانندگی,done,داشبورد زنده: دورسنج، سرعت‌سنج، بنزین، دما,v5 p1e: tach arc + fuel + temp gauges
 9,A1,P1 ماشین و رانندگی,done,چراغ‌های هشدار داشبورد هنگام آسیب,v5 p1e: engine/temp/fuel/tire/handbrake/turn lights
-10,A1,P1 ماشین و رانندگی,in_progress,مصرف بنزین و پمپ بنزین با انیمیشن سوخت‌گیری,v5 p1e: fuel use + refuel at gas station with fill bar/sound; 3D nozzle anim still todo
+10,A1,P1 ماشین و رانندگی,in_progress,مصرف بنزین و پمپ بنزین با انیمیشن سوخت‌گیری,v30 gas station refuel via PV.pay (anim/fill bar pending)
 11,A1,P1 ماشین و رانندگی,planned,پنچری لاستیک و تعویض زاپاس با انیمیشن,
 12,A1,P1 ماشین و رانندگی,planned,کاپوت باز شدنی با موتور مدل‌شده,
 13,A1,P1 ماشین و رانندگی,planned,صندوق عقب باز شدنی با بار داخلش,
@@ -80,7 +80,7 @@ id,agent,phase,status,idea,note
 79,A2,P4 کاراکتر، چهره و انیمیشن,planned,فیزیک لباس و مو با باد,
 80,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,برنامه روزانه NPC: خانه، کار، خرید، خواب,
 81,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,بازار سنتی با فروشنده‌هایی که داد می‌زنند,
-82,A3,P3 زنده بودن دنیا، NPC و پلیس,in_progress,نانوایی سنگکی با صف و بوی نان (افکت),v29 street29 bakery queue (no smell fx yet)
+82,A3,P3 زنده بودن دنیا، NPC و پلیس,done,نانوایی سنگکی با صف و بوی نان (افکت),"v30 build30 enterable bakery (buy hot sangak 15,000 Toman) + v29 queue"
 83,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,بستنی‌فروشی، آب‌میوه‌فروشی و دکه روزنامه,
 84,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,دستفروش مترو,
 85,A3,P3 زنده بودن دنیا، NPC و پلیس,planned,گدا، نوازنده خیابانی و آدم‌های جالب,
@@ -145,7 +145,7 @@ id,agent,phase,status,idea,note
 144,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,ایستگاه‌های قطار با مترو تهران,
 145,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,تابلوهای راهنمای دوزبانه فارسی/انگلیسی,
 146,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,علائم رانندگی کامل و چراغ راهنمایی,
-147,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,in_progress,پمپ بنزین، تعمیرگاه، کارواش در مسیرها,v29 street29 mechanic+carwash service lots (gas station still v5)
+147,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,done,پمپ بنزین، تعمیرگاه، کارواش در مسیرها,v30 build30 gas station «آریانفت» + v29 mechanic/carwash
 148,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,رستوران‌های بین راهی,
 149,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,نقشه بزرگ با زوم و مسیریابی GPS صوتی فارسی,
 150,A4,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,planned,مینی‌مپ چرخشی,
@@ -410,10 +410,10 @@ id,agent,phase,status,idea,note
 409,A16,P1 ماشین و رانندگی,done,سقف از بالا دیده شود باریک‌تر از کف (Tumblehome)؛ بدنه از نمای جلو کمی شکم‌دار,p1b_cars
 410,A16,P1 ماشین و رانندگی,done,چراغ‌ها: شکل دقیق هر مدل (۴۰۵ چراغ مستطیلی کشیده، پیکان دو چراغ گرد، ۲۰۶ چراغ بادامی، GT-R چهار چراغ گرد عقب),p1b_cars
 411,A16,P1 ماشین و رانندگی,done,آینه‌ها روی در، هم‌قد زیر شیشه، نه روی سقف,v4 p1_cars
-412,A16,P1 ماشین و رانندگی,planned,دستگیره‌ی درها روی خط کمر، با فاصله‌ی درست از هم,
+412,A16,P1 ماشین و رانندگی,done,دستگیره‌ی درها روی خط کمر، با فاصله‌ی درست از هم,v30 garage30 3D handles on beltline
 413,A16,P1 ماشین و رانندگی,in_progress,هر ماشین دقیقاً تعداد درِ واقعی‌اش (۲۰۶ سه‌در/پنج‌در، M4 دودر، ۹۱۱ دودر),p1b partial
 414,A16,P1 ماشین و رانندگی,done,اگزوز در جای واقعی (۹۱۱ دو تا وسط، M4 چهار تا، پیکان یکی کنار),p1b_cars
-415,A16,P1 ماشین و رانندگی,in_progress,رینگ‌ها با تعداد پره‌ی شبیه نمونه‌ی واقعی,p1b partial
+415,A16,P1 ماشین و رانندگی,in_progress,رینگ‌ها با تعداد پره‌ی شبیه نمونه‌ی واقعی,v30 garage30 rims+discs+calipers; per-model spoke counts partial
 416,A16,P1 ماشین و رانندگی,planned,داخل کابین: فرمان سمت چپ (ایران/آمریکا/اروپا)، سمت راست برای ماشین‌های ژاپنی در توکیو,
 417,A16,P1 ماشین و رانندگی,in_progress,صندلی‌ها، داشبورد و پشت‌آمپر ساده ولی در جای درست، تا از پشت شیشه خالی دیده نشود,p1b partial
 418,A16,P1 ماشین و رانندگی,planned,«آزمایشگاه ماشین» (pvlab موجود) با عکس سه‌نما (جلو، بغل، بالا) پشت مدل به‌صورت شفاف، برای منطبق کردن خط‌ها,
@@ -425,8 +425,8 @@ id,agent,phase,status,idea,note
 424,A16,P1 ماشین و رانندگی,planned,بدنه با پروفیل‌های واقعی (Loft از چند مقطع) نه جعبه‌ی روی هم چیده,
 425,A16,P1 ماشین و رانندگی,planned,لبه‌های گرد (Bevel) روی همه‌ی گوشه‌ها، حتی ۱ سانت؛ ماشین بدون لبه‌ی گرد اسباب‌بازی به نظر می‌آید,
 426,A16,P1 ماشین و رانندگی,planned,پنل‌گپ (خط باریک بین درها و کاپوت) با تکسچر نرمال، نه هندسه‌ی اضافه,
-427,A16,P1 ماشین و رانندگی,planned,رنگ ماشین با کلیرکت (لایه‌ی براق) و فلیک متالیک ریز,
-428,A16,P1 ماشین و رانندگی,planned,شیشه‌ها کمی تیره با انعکاس آسمان,
+427,A16,P1 ماشین و رانندگی,in_progress,رنگ ماشین با کلیرکت (لایه‌ی براق) و فلیک متالیک ریز,v30 garage30 metallic paint; clearcoat flake not yet
+428,A16,P1 ماشین و رانندگی,done,شیشه‌ها کمی تیره با انعکاس آسمان,v30 garage30 tinted glass + sky reflection
 429,A16,P1 ماشین و رانندگی,planned,صفحه‌ی مقایسه: عکس واقعی کنار اسکرین‌شات بازی برای هر ۱۵ ماشین (کار باقی‌مانده‌ی لیست),
 430,A16,P1 ماشین و رانندگی,planned,نسخه‌ی LOD سه‌گانه برای هر ماشین تا گوشی ضعیف هم روان بماند,
 431,A16,P1 ماشین و رانندگی,planned,چرخ‌ها هنگام فرمان واقعاً بچرخند (فقط چرخ جلو) و موقع ترمز شدید بدنه جلو برود پایین,
@@ -1235,7 +1235,7 @@ id,agent,phase,status,idea,note
 1234,A102,P9 فنی، کیفیت، آنلاین و پولیش,planned,شکارچی کرش: خطاهای کنسول/WebGL/حافظه را خودکار پیدا، تکرار و درست کند.,agent role (wave 4)
 1235,A103,P7 جهان بدون لودینگ، فرودگاه، قطار و کشورها,done,غول‌ساز جهان: دنیا چند برابر بزرگ‌تر (شهر، حومه، روستا، جاده‌ی بین‌شهری و بین‌کشوری، البرز، دماوند، کویر، جنگل شمال، خلیج و خزر، جزیره) با تولید رویه‌ای seed ثابت، استریم چانک، LOD/ایمپاستر، بدون لودینگ؛ هر چند صد متر یه ریزه‌کاری,"v27 world27: Tehran 1.56→4.75 km, ring freeway, 4 outer districts"
 1236,A104,P3 زنده بودن دنیا، NPC و پلیس,in_progress,روح‌بخش NPCها: شخصیت کامل هر آدم (تیپ شخصیتی، شغل، سن، لهجه، محله، حال امروز، برنامه، راز، آرزو، حافظه، شایعه)؛ گفتگو با هر NPC وابسته به شخصیت (تعارف، شوخی، دعوا، چانه، ماموریت کوچیک، لو دادن، رابطه)؛ مغز آفلاین داخل فایل + حالت اختیاری API با کلید خود کاربر,agent role (wave 5)
-1237,A105,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,نگهبان «هیچ مکعب خالی»: اسکن کل نقشه، هر جعبه‌ی لخت با نما، پنجره، بالکن، تابلو، کولر، گلدان، نور و زندگی پر شود؛ آزادی ورود و تعامل بیشتر؛ درصد جعبه‌ی لخت در هر گزارش اندازه‌گیری و کم شود بدون افت فریم,"v12: a105_fill first pass: sparse lots 26%->0% in 13 cities (triangle metric); interiors, tower podiums, landmarks still TODO"
+1237,A105,P2 زیبایی شهر، تهران و اصفهان، ساختمان‌ها,in_progress,نگهبان «هیچ مکعب خالی»: اسکن کل نقشه، هر جعبه‌ی لخت با نما، پنجره، بالکن، تابلو، کولر، گلدان، نور و زندگی پر شود؛ آزادی ورود و تعامل بیشتر؛ درصد جعبه‌ی لخت در هر گزارش اندازه‌گیری و کم شود بدون افت فریم,v30 build30 far-LOD crowns (cornice/خرپشته/tanks/hips) on 962 lots; far boxes still plain-ish
 1238,A106,P9 فنی، کیفیت، آنلاین و پولیش,done,مغز متفکر + اتاق فکر ۶ نفره (هنرمند، مهندس، بازیکن، اقتصاددان، منتقد) برای تصمیم‌های مهم + تخته‌ی هماهنگی مشترک build/BOARD.md,"agent role (wave 5, سوپر پرو)"
 1239,A107,P9 فنی، کیفیت، آنلاین و پولیش,done,مستندساز و بسته‌ی تحویل: بلوک pasargad-handoff داخل هر HTML، HANDOFF.md/PDF همیشه به‌روز، تحویل در ۸۵٪ سهمیه، درصد سهمیه در هر گزارش,build/handoff.py
 1240,A108,P3 زنده بودن دنیا، NPC و پلیس,planned,شبیه‌ساز زندگی مردم: هویت و تیپ (A104)، برنامه‌ی روزانه خانه→کار→خرید→تفریح، شغل و درآمد و خرج تومانی (A22/A39/A97)، هدف و نیاز، رابطه و حافظه؛ NPCهای خلافکار که پلیس (A21) واقعاً دنبالشان می‌کند، دستگیری و دادگاه (A72)، بازیکن دخالت یا شاهد؛ سه سطح شبیه‌سازی (نزدیک کامل، متوسط ساده، دور آماری)، ۶۰fps؛ گروه‌ها خیالی (A101),"agent role (wave 6, 2026-12-28)"
@@ -1420,3 +1420,30 @@ id,agent,phase,status,idea,note
 1419,W3-GARAGE,wave3 v29,done,garage29: 13 cars rebuilt in Blender with own silhouettes (no shared cabin) — shading still below p405 bar,2027-01-01
 1420,W3-STORY2,wave3 v29,done,"story29 «شیفت شب»: grounded 4-chapter story (ride-app night driver, fictional people), tested end to end",2027-01-01
 1421,W3-STORY2,wave3 v29,done,"story27 «پرونده‌ی نارنج» full automated playthrough 5/5 chapters + ending, 0 errors",2027-01-01
+1422,A239,wave4 v30,done,micro30: concrete power poles (3 Blender variants: plain / pole-mounted street light / transformer drum) along one side of every Iranian street,v30 micro30
+1423,A239,wave4 v30,done,"micro30: sagging catenary power + telecom cables between poles (5 wires, slope-aware) + messy service drop wires to facades",v30 micro30
+1424,A239,wave4 v30,in_progress,"micro30: crows and pigeons perched on the cables that flush when the player comes close, return later",v30 micro30 code in; perched birds not seen in tests
+1425,A239,wave4 v30,in_progress,"micro30: pigeon flocks that peck on sidewalks, take off (wing-flap sound) when you approach or drive past, circle and land elsewhere",v30 micro30 code in; flocks not seen in tests
+1426,A239,wave4 v30,in_progress,"micro30: stray cats (vertex-animated, 7 coats) sitting by bins / on bin lids / door steps, wandering, fleeing along the sidewalk when approached",v30 micro30 code in; cats not seen in tests
+1427,A239,wave4 v30,done,"micro30: blue municipal Persian street-name plates at corners (fictional names, same name along a straight street, district line)",v30 micro30
+1428,A239,wave4 v30,done,"micro30: Persian traffic signs on posts (ایست, ۳۰/۵۰, no entry, no parking, no stopping, give way, crossing) chosen by junction type",v30 micro30
+1429,A239,wave4 v30,done,"micro30: painted kerb stones — black-white at corners, red-white at bus stops, yellow-black on some boulevards",v30 micro30 (345 kerb pieces near player)
+1430,A239,wave4 v30,done,"micro30: جوی water gutters along main streets with lips, dark bed, water film and concrete slab bridges",v30 micro30
+1431,A239,wave4 v30,done,micro30: 1100 L municipal wheeled bins (green/orange/grey) against the kerb with overflowing garbage bags (collision solids),v30 micro30
+1432,A239,wave4 v30,in_progress,"micro30: plant pots at home doors (terracotta geranium, ficus, olive-oil-can basil)",v30 micro30 pots: unverified in shots
+1433,A239,wave4 v30,done,"micro30: manhole covers on the road, some steaming (more in cold / at night)",v30 micro30
+1434,A239,wave4 v30,in_progress,micro30: yellow-black speed bumps on residential streets that jolt the player's car (camera shake + haptic),v30 micro30 bumps: unverified
+1435,A239,wave4 v30,done,micro30: telecom cabinets and electric meter boxes on the sidewalk,v30 micro30
+1436,A239,wave4 v30,done,micro30: parked 125 cc motorbikes in angled groups (on the walk or at the kerb where a jub runs),v30 micro30
+1437,A239,wave4 v30,done,micro30: white lime bands painted on plane-tree (چنار) trunks,v30 micro30
+1438,A239,wave4 v30,in_progress,"micro30: paper posters on poles (tutoring, lost cat, movers, concert — fictional, tear-off phone strips)",v30 micro30 posters: unverified
+1439,A239,wave4 v30,done,micro30: kebab grills with glowing coals + smoke in front of street29 kebab bays during open hours,v30 micro30 kebab smoke
+1440,A239,wave4 v30,in_progress,"micro30: night light — glow pools under pole lamps (a few flicker), neon/shop-window light spill on the sidewalk in front of open shops",v30 micro30 night glow: night shot pending
+1441,A239,wave4 v30,done,"micro30: instanced near-player layer (≈28 draw calls, grid culling 12 m step, pooled animated agents, low-quality scaling)",v30 micro30 instanced layer
+1442,w4,v30,done,"teaser30: the [private repo] teaser re-edited (pacing, Persian title card, self-synthesised sting) REPLACES the game intro, skip button, replay «تیزر» pill, shown in README",2027-01-02
+1443,w4,v30,done,"build30: cliff/hill villa pads get stone retaining walls + skirts (61 estates), no floating pad",2027-01-02
+1444,w4,v30,in_progress,build30: civic picks exclude the player home/HQ lot and venue lots (hospital was on the home lot),2027-01-02
+1445,w4,v30,done,"build30: enterable supermarket and cafe with interior dressing (door prompt, exit)",2027-01-02
+1446,w4,v30,done,"perf30: ground HLOD rebuilt (grey-screen root cause fixed), touch DPR cap, quality governor, #perf30 profiler; build/PERF.md CPU x4 v28/v29/v30",2027-01-02
+1447,w4,v30,done,perf30 bug sweep: Empire quick pill no longer covers the × of menu sheets,2027-01-02
+1448,w4,v30,done,"garage30: blotchy shading fixed (clean-body AO, weighted normals) + 3D lamps, mirrors, wipers, antennas, fictional Iranian-style plates",2027-01-02

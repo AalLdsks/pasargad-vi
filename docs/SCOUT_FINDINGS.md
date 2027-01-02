@@ -30,7 +30,7 @@ Yalda kursi night with real Hafez omen + stealing the neighbour's watermelon · 
 - **Story opening already in FORGE**: عمو ناصر, the shattered «لوح زرین پاسارگاد» held by six "wolves" — the story team should keep that spine.
 
 ### S-D. Storylet banks (huge, Persian, already written)
-- `[private]/work/src/gtalife_r122/data/route_events.json` — 32 driving events with 2–3 choices and weighted outcomes (red light, …) → **road-trip storylets** on `PV.travel` and long highway drives.
+- `[private]/work/src/[private repo]_r122/data/route_events.json` — 32 driving events with 2–3 choices and weighted outcomes (red light, …) → **road-trip storylets** on `PV.travel` and long highway drives.
 - `…/data/moments.json` (188 KB) — place-bound micro-choices (café, bookshop café, cat café, rooftop, student café, fortune café…) with mood/rep effects → **interior storylets** for PV.inside.
 - `…/data/calendar.json` — Iranian calendar: Nowruz, Sizdah-be-dar, Saadi/Ferdowsi/Attar days, Haft-sin, overheard lines, konkur → **daily calendar flavour** (greeting, shop decor, radio line).
 - `…/data/jobs.json` — 404 jobs, each with place, tools, two sensory lines, 5 rank titles and scenarios → side-jobs and ped professions.
